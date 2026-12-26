@@ -1,0 +1,7 @@
+Evidence manifest
+=================
+Screenshots: S1.png, S2.png, S3.png, S4.png, S5.png, S6.png
+Report: Report/Final_Report.pdf
+Text outputs: Outputs/*.txt
+
+Note: nmap.txt was empty in the supplied archive and is retained only as an empty file if present; it is not relied upon by the report.

@@ -1,0 +1,22 @@
+PASSIVE RECONNAISSANCE – nmap.org
+
+1. Registrar: Dynadot Inc.
+   Potential misuse: Attackers could use registrar information
+   when planning domain-related social engineering.
+
+2. Domain creation date: 18 January 1999.
+   Potential misuse: Public domain history can help attackers
+   build a profile of an organisation.
+
+3. Name servers: ns1.linode.com to ns5.linode.com.
+   Potential misuse: Infrastructure information may help attackers
+   map the organisation's DNS hosting.
+
+4. DNSSEC status: Unsigned.
+   Potential misuse: Lack of DNSSEC leaves DNS responses without
+   DNSSEC's cryptographic authenticity protection.
+
+Certificate Transparency:
+Examples found: www.nmap.org, svn.nmap.org, issues.nmap.org.
+These names reveal publicly listed subdomains that may need
+security monitoring.
