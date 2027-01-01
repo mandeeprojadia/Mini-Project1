@@ -3,7 +3,7 @@
 **Project:** Security Assessment – Reconnaissance, Scanning & Vulnerability Analysis  
 **Author:** Mohit  
 **Programme:** BCA, Shekhawati Institute  
-**Date:** 25 December 2026
+**Date:** 26 December 2026
 
 ## Overview
 This repository contains an educational security assessment of a deliberately vulnerable Metasploitable 2 virtual machine using Kali Linux in an isolated VirtualBox host-only network.
